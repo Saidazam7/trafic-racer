@@ -1,0 +1,154 @@
+# Авторы 3D-моделей
+
+Модели взяты со Sketchfab по лицензии [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Для игры они упрощены и перекрашены.
+
+- [VAZ-2101 3D Model](https://sketchfab.com/3d-models/79e4c0ed1beb4d29b19b64ca86f5f8a3), AlStone
+- [VAZ-2106](https://sketchfab.com/3d-models/a73b3cdeddd846209bf7c73d5f04d20f), domhathair
+- [Lada 2108 Low-poly](https://sketchfab.com/3d-models/f49d70e0231d4ca3b789bec7d99b0637), markdragan
+- [Vaz 2109 Police](https://sketchfab.com/3d-models/b81e6c505db745aab15b93c2d2f0024a), EvgenyS
+- [Gaz 24 Volga](https://sketchfab.com/3d-models/6e87cb4fa6aa4a85b6afd4623a0c2dfb), assg709
+- [UAZ-469 (A-469)](https://sketchfab.com/3d-models/bb90dcb38f8e4a2d89a681320266e737), strannik961
+- [Moskvich 412](https://sketchfab.com/3d-models/b6eb96e28f184cf5a8098f68570f2314), stenjus
+- [Chevrolet Tahoe 2007](https://sketchfab.com/3d-models/a11d407e141b4a88b2a424060075e357), David\_Holiday
+- [Chevrolet camaro 2010](https://sketchfab.com/3d-models/9fa6d9b0c4ef40ef865410334c99b5ac), QlER5
+- [2019 Chevrolet Corvette C8 Stingray](https://sketchfab.com/3d-models/790c40ccff6843eab0b7b4bd18421ff8), Haris3D
+- [Toyota Supra](https://sketchfab.com/3d-models/6cf7f742561048afa59a22d897da8172), PedroRB
+- [Toyota Corolla AE86](https://sketchfab.com/3d-models/928ff8b1c8014aeaa76bbc547718bc76), faizmikey333
+- [2021 Lexus ES350 F Sport](https://sketchfab.com/3d-models/ec3a23f5653d44a68b4b2d5d6c3a582b), David\_Holiday
+- [Low Poly Lexus LFA](https://sketchfab.com/3d-models/56c3a62e5bb645d8afaf1dcfa4b665ea), yokatann
+- [2015 Hyundai Tucson](https://sketchfab.com/3d-models/7674a3bd168a451daf73fc0a33d39589), razor24
+- [Kia Optima K5 2021 3d Modele](https://sketchfab.com/3d-models/98b27f2c284146b7b64698f094c0f7d5), rwwwewe
+- [Kia Sportage (SL 2011-2014)](https://sketchfab.com/3d-models/f15205a444fb42f7a2ebf6765a36026a), farhad.Guli
+- [bmw e30](https://sketchfab.com/3d-models/bec7c2a0d6614ac48df068b06cedd1c7), misha1234212
+- [bmw-m3-e46](https://sketchfab.com/3d-models/d7ddeecd902b4f82a4b0b9c43572b973), mahdiadib99
+- [2009 BMW M5 E60](https://sketchfab.com/3d-models/46799ff9bae44dc79e8f481bd9a3ae0b), G305er
+- [BMW M4 CS G82 2021 (Sapphire Black Metallic)](https://sketchfab.com/3d-models/a05107b16891426c98d0ab4b271acf03), eldaaar
+- [2020 BMW X5 M Competition](https://sketchfab.com/3d-models/9b211d525797457e988c903f67d0b753), David\_Holiday
+- [2015 BMW i8](https://sketchfab.com/3d-models/37d7468d2c314205b048df4bfd66eb32), David\_Holiday
+- [2018 Mercedes Benz E63 AMG S Wagon](https://sketchfab.com/3d-models/da7dc289aeee4c8590762a1218b1bc6d), sinnik
+- [Mercedes-Benz 300 SL Gullwing](https://sketchfab.com/3d-models/505241c829c540a4921533000736904e), Lexyc16
+- [Audi Q7](https://sketchfab.com/3d-models/1bd807b75ca744c2b639740ecd7ff6fa), savelliy07
+- [Audi RS6 Avant (2020)](https://sketchfab.com/3d-models/6d4913db79554d89b6cc488aca6b6bbc), yann35561
+- [3D AUDI TT 2001](https://sketchfab.com/3d-models/dcc020506cc1410f8c9f55797fa85db8), ngstudio
+- [Audi R8](https://sketchfab.com/3d-models/d10f75f74355452f8e417cc36f253841), Adityakm
+- [1980 Audi Ur Quattro](https://sketchfab.com/3d-models/b9ccdd8ddc154ee99ab153794042fd07), RDoman
+- [Volkswagen Beetle](https://sketchfab.com/3d-models/4332c636722c4d5da3b8b3e8abf25c74), chris\_r32
+- [VW Golf 2](https://sketchfab.com/3d-models/c9f47e2e291241d2a490adab1d1ca921), teofels
+- [Volkswagen Golf GTI](https://sketchfab.com/3d-models/d576cd566ab74a37bfb4168c5348c21a), giuffridamassimino
+- [Volkswagen Polo sedan](https://sketchfab.com/3d-models/004bef020bb34445b2b31e97552cd421), poormancantaffordto3dmodels
+- [Volkswagen Touareg](https://sketchfab.com/3d-models/07c302e35be64fd5acd20d0e06f5b26a), David\_Holiday
+- [Nissan skyline GTR r34](https://sketchfab.com/3d-models/f621f91e2e4847b697cf7df4e30a42e4), fast-07
+- [Nissan 350z](https://sketchfab.com/3d-models/18c081f765854d249bb8dc580a1e9f7c), David\_Holiday
+- [Nissan Silvia S15 Custom](https://sketchfab.com/3d-models/4455420f64fc4b899a934cd3413e7395), Socksthecat
+- [2017 Honda Civic Si custom](https://sketchfab.com/3d-models/7cfbf41c94fc4f8a988ab441af702722), Socksthecat
+- [Honda NSX 1990](https://sketchfab.com/3d-models/1cc15628a00a4739a6b6c01128927c8d), Lexyc16
+- [Mazda 6 Sport](https://sketchfab.com/3d-models/c551bd5dbfa84d2eb5bc8ddd60536d2f), David\_Holiday
+- [Mazda RX-7 FD](https://sketchfab.com/3d-models/d35ff630df614771b82e7b2f59035b1e), Lexyc16
+- [Mazda Miata MX-5 NA](https://sketchfab.com/3d-models/d51fcd44b74f4daf8012c41e0400c041), Lexyc16
+- [Mitsubishi Lancer Evolution IX](https://sketchfab.com/3d-models/ee88ad9414884bdabaf0658943ac339b), benitkibabu
+- [Mitsubishi Pajero 4WD \[FREE / GAMEREADY\]](https://sketchfab.com/3d-models/bec38f586d9349ee9c1f295b6f5569cb), rileylane
+- [Subaru Impreza WRX](https://sketchfab.com/3d-models/07afb3b74d5e4c78832c6ab91e5d93a1), David\_Holiday
+- [Ford Focus ST (MK3)](https://sketchfab.com/3d-models/9a4b0859a3484e2ebfbc9eb54537b5eb), savelliy07
+- [2007 Ford Mondeo](https://sketchfab.com/3d-models/627343b00fcf4d3b831932578867c032), David\_Holiday
+- [Ford F150 Raptor Sport](https://sketchfab.com/3d-models/cc181b895369478e9fba284cd13dc2c5), David\_Holiday
+- [( FREE ) Dodge Challenger SRT](https://sketchfab.com/3d-models/38a1fd572beb433fa2d26d8c1070c8fa), Lambo\_SC04
+- [Dodge Charger](https://sketchfab.com/3d-models/a8880063a17548db8c3446a3bc04c590), David\_Holiday
+- [Jeep Wrangler Rubicon 2010](https://sketchfab.com/3d-models/e70b7558c605496ca192838c1ba42187), mr.sharmajinx
+- [2021 Cadillac Escalade](https://sketchfab.com/3d-models/8330bdf5cbaf4e25a9031990ca8621de), David\_Holiday
+- [Range Rover SVAutobiography](https://sketchfab.com/3d-models/f8d011169e5140598e52a40d734c0421), David\_Holiday
+- [2021 Land Rover Defender 110](https://sketchfab.com/3d-models/26f042fcf1594890a529bfb41f0fae0d), David\_Holiday
+- [Bentley Continental GT](https://sketchfab.com/3d-models/a215ec0aa4064008b3ca5b1a71e133a3), e4Alex4
+- [Lamborghini Countach lp500s - Special 500k views](https://sketchfab.com/3d-models/32e9ee8d129e4c2992e1753b4fc3094c), Lambo\_SC04
+- [Lamborghini Aventador LP700](https://sketchfab.com/3d-models/67796ac0bfa54c5cbe34dffc9847264d), David\_Holiday
+- [Lamborghini Urus 2018](https://sketchfab.com/3d-models/32964087f5d24c3e90482724ddfc2fef), kirikom9000
+- [Bugatti Chiron Sport](https://sketchfab.com/3d-models/83aeb2903e8f4c4b8667f55e3b34cf3d), syyntax
+- [2017 Aston Martin DB11 \[5.2L Twin-Turbo V12\]](https://sketchfab.com/3d-models/936854ba7dde46f09a47d355d433808c), Haris3D
+- [Jaguar E\_TYPE](https://sketchfab.com/3d-models/32aa25ea6e1b40f395b2aff33ca0a279), kikumi
+- [Tesla Model-S](https://sketchfab.com/3d-models/79cc7a8accfb421fa5981d4186fbfd75), oriolfrancin99
+- [Audi RS5](https://sketchfab.com/3d-models/75d636ab26b1423ca61ffd0fd758fd0a), WillisChiejina
+- [audi car RS7 3d model](https://sketchfab.com/3d-models/bb5bf38ce8f4453195adc60bcc225849), OMERJtutorial
+- [BMW M3 E30](https://sketchfab.com/3d-models/6d67d12a2abe4e119842f65e46fa2f67), temp0.crazy
+- [2002 BMW M5 E39 4.9](https://sketchfab.com/3d-models/e36c10b0969945b99208089f0923dca5), Poland
+- [BMW 7-series (F01)](https://sketchfab.com/3d-models/6d4ca2cabcee4c6f9980a5b019b01448), savelliy07
+- [BMW M2 Coupe](https://sketchfab.com/3d-models/6b425fa3d4e74eb9bf3c94d98a4beba3), MdMahib
+- [Mercedes-Benz E-Class (W212)](https://sketchfab.com/3d-models/9b70707fd2304f578175158564719c5d), savelliy07
+- [Mercedes-Benz S-Class W222](https://sketchfab.com/3d-models/148c7b6bf06e44c9ae2bb923ff8b4846), Ryan.Qin
+- [Mercedes S55](https://sketchfab.com/3d-models/5b7f78822e1e46089205ed8b1b0b2b01), David\_Holiday
+- [Mercedes Benz GLS 580](https://sketchfab.com/3d-models/b5af1a627724412aafca863feab06095), L.F.Contop
+- [Mercedes GLB AMG](https://sketchfab.com/3d-models/8e5418418908427b997e429e02dfafc4), RADMATTER12
+- [2012 Mercedes Benz SLS AMG Roadster](https://sketchfab.com/3d-models/d9dc4af4a6e645b19ebd7d423870e0f7), the\_86\_guy
+- [Golf R32](https://sketchfab.com/3d-models/8171332b39be45e896a7fdf3c3e66354), nickbroad
+- [Volkswagen Passat Variant R- Line2016](https://sketchfab.com/3d-models/f946c79a2e534137a5ffd30aa0173566), ANDREO12
+- [Nissan 180sx \[FREE\]](https://sketchfab.com/3d-models/b37cea6e8a864a2aa602934ddb0e6ff0), autoNgraphic
+- [Nissan Titan](https://sketchfab.com/3d-models/28989036293e4cb68bf200aaaa612774), hasnatahmedkhan216
+- [Honda Civic Type-R](https://sketchfab.com/3d-models/770a5c9b025449f59769d8cd27d915bb), shindedhirendra780
+- [1991 Honda Civic EG6](https://sketchfab.com/3d-models/f81da34570b145deb463fa091604d251), rifdanzz
+- [Mazda-3](https://sketchfab.com/3d-models/0811f0d3785243a5ad05bd1b84457273), David\_Holiday
+- [Ford Explorer ST](https://sketchfab.com/3d-models/7245ab8eb82248dfb93493ed9a79e1b1), David\_Holiday
+- [Ford Crown Victoria](https://sketchfab.com/3d-models/76d7f3373a5548ef86821c95c68fbe55), David\_Holiday
+- [1965 Ford Mustang](https://sketchfab.com/3d-models/7e93cc22b96a4788897a513374ef4486), David\_Holiday
+- [1967 Shelby GT 500 Ford Mustang](https://sketchfab.com/3d-models/b472057e7749488b867e6c72d365b925), FinleySearle
+- [Dodge Viper 2010](https://sketchfab.com/3d-models/a3ab68741e494d9296df3e9d98d7ff16), David\_Holiday
+- [Dodge Ram 1500](https://sketchfab.com/3d-models/5b3898052ca64641ab1857a638551039), David\_Holiday
+- [Dodge Charger 1968](https://sketchfab.com/3d-models/82feaaceb0f54d6f9121a637a87385fe), David\_Holiday
+- [Jeep Grand Cherokee Trackhawk](https://sketchfab.com/3d-models/f8024595e11c48119877c9c7cc554abc), David\_Holiday
+- [Range Rover Evoque](https://sketchfab.com/3d-models/6fa6ea819b6144bfa3fe03c7dccf1e54), David\_Holiday
+- [Rolls Royce Ghost](https://sketchfab.com/3d-models/f93b7cfaff924ade9b2d0b7b5e5e6418), impozzible
+- [Porsche 911 GT3](https://sketchfab.com/3d-models/78d5c47ab2554c2592b7e499179a0792), ChevroletSS
+- [Porsche Cayman 2017](https://sketchfab.com/3d-models/1479234973cd4ab0a779af3a10642b60), ANDREO12
+- [2005 Porsche Carrera GT](https://sketchfab.com/3d-models/0920bd50e34041269a6c5144eb1016e6), koyd
+- [Porsche 918 Spyder](https://sketchfab.com/3d-models/a052ffe9832c4197b861c1a947618e46), srush651
+- [Lamborghini Huracan](https://sketchfab.com/3d-models/1567b09d831549b1bec31febb8988184), abhp
+- [( FREE ) Lamborghini Centenario LP-770](https://sketchfab.com/3d-models/f70732dbd53c4c9daef0b9904d51dd5a), Lambo\_SC04
+- [2020 Lamborghini Sian](https://sketchfab.com/3d-models/df1917d8890d454d9cb72347729efd2d), Tiaan.Pretorius
+- [McLaren P1](https://sketchfab.com/3d-models/f3c3e3298033428892ee5c761c7e2ca5), subholax
+- [Bugatti Veyron](https://sketchfab.com/3d-models/dcd46c60fcc9416e8750aed2e04f7071), jjobson98
+- [Tesla Roadster 2020](https://sketchfab.com/3d-models/1fbf29e297bd4a17ac39a00a378441d8), metarex.4d
+- [Volvo 740](https://sketchfab.com/3d-models/2d44c05d36424ceb96e6da7451df782d), bigslavehd
+- [volvo v70](https://sketchfab.com/3d-models/6a1aed1ffa8741e292d5b9043fdaaf9c), bigslavehd
+- [Citroen C1](https://sketchfab.com/3d-models/334053c217c749c2ab12f664050c9435), 3DDomino
+- [Opel Kadett E](https://sketchfab.com/3d-models/ebfcbe8a80464f2aa65fb19c90070647), poormancantaffordto3dmodels
+- [2009\_Chevrolet\_Aveo](https://sketchfab.com/3d-models/0b2cf39c664043ccbdb5fa0261ae5644), creativelion
+- [Chevrolet Aveo Sonic 2012](https://sketchfab.com/3d-models/ea9b76d859204ed0a954a2afe55319a7), \_the.render.box\_
+- [Suzuki Swift](https://sketchfab.com/3d-models/218c3c0c6afd4d0eb343bd50d8868fd0), CasacadeOperations
+- [Maserati Granturismo Mc Stradale](https://sketchfab.com/3d-models/c4aa1cf6461048e3b75a77ff027f90c6), MarcosGigena
+- [GMC Sierra Crew Cab](https://sketchfab.com/3d-models/08efe03a95634fc5ae9a8a7e716fc49e), David\_Holiday
+- [2019 Lincoln Navigator](https://sketchfab.com/3d-models/1da79a33e49d4d2eabc5b5cbac578adf), David\_Holiday
+- [2018 Lincoln Continental](https://sketchfab.com/3d-models/52d39390a03a4c81824adf7309aac3de), David\_Holiday
+- [Cadillac CT5](https://sketchfab.com/3d-models/fee53419bf07472abec92f155de467a7), David\_Holiday
+- [Cadillac CT6 3D Model](https://sketchfab.com/3d-models/331a5931230440078a0cc4e42901f7d7), IPfuentes
+- [2019 Hyundai Kona](https://sketchfab.com/3d-models/20896e8928d943dabcaaf67dbb53c9da), RADMATTER12
+- [Kia Optima (K5)](https://sketchfab.com/3d-models/a50e6423aa49488bb1e6936979884748), savelliy07
+- [Toyota Hilux SR 2016](https://sketchfab.com/3d-models/ab6964baf1154eaebc97133c58c9119d), David\_Holiday
+- [Toyota Land Cruiser J200 2017](https://sketchfab.com/3d-models/374e85a6e18743429f6d9c0e7bbffb3c), David\_Holiday
+- [Toyota Celica ST205 GT4](https://sketchfab.com/3d-models/af4fec1626f047339857d98b4f0f7273), 3dcarsmodels
+- [Lexus LC-500](https://sketchfab.com/3d-models/3f6118da005a457a9ce6d737e5d1e37d), Socksthecat
+- [Lexus SC300 1993](https://sketchfab.com/3d-models/2070ca6185464d8f9dd44a59e674392b), Lexyc16
+- [2016 Aston Martin Vulcan](https://sketchfab.com/3d-models/c5f6b96a6c1c45e7b8d9de7b61fac547), Nishantgurjar
+- [Rolls Royce Silver Cloud](https://sketchfab.com/3d-models/ad12592850754489896ba42fb4f2fe06), bluoppVR
+- [Micro Cooper](https://sketchfab.com/3d-models/acf51efb696d4fc1a20ffb17ce92071c), TimoShch
+- [Daewoo - Nexia\\Cielo](https://sketchfab.com/3d-models/90006f59fd594d2b95f1469f651491f1), vsevolod\_smoki
+- [Volga GAZ 3102](https://sketchfab.com/3d-models/156d3329c0644057b9becce591b98fa2), artemfesenko7
+- [Game-ready asset "GAZ 21 Volga"](https://sketchfab.com/3d-models/12c336887d8d4abd908a464fc656cdfd), Daniel\_Baku
+- [Toyota Prius](https://sketchfab.com/3d-models/aa599d492d3d4618a1bf5f3786e1bbd9), AirplaneChef
+- [Mclaren 720s](https://sketchfab.com/3d-models/ac20678eb5fc451a98de7ae6b42e66c7), AndrewDeltoro
+- [Aston Martin DB5](https://sketchfab.com/3d-models/bf1fe23e1578417ab11db67dc89fbe32), AngryBearr
+- [Toyota Corolla (KE80)](https://sketchfab.com/3d-models/2b30faa611e64177a94a69098d27d1fb), phac
+- [Toyota corolla e70 (1980)](https://sketchfab.com/3d-models/c4d66d21968c41da89114e2300578bc5), ditovirnantio
+- [Mercedes S-class](https://sketchfab.com/3d-models/8095e37cc664438d9e0995481280da97), sipanbareyan
+- [Chevrolet Damas](https://sketchfab.com/3d-models/70f8556e4b3840e7b975f0e000b54757), own.guest
+- [2013 Mercedes-Benz Splinter Passenger van](https://sketchfab.com/3d-models/ae025c380da7453a8912bec06d3557bb), nekkantisrikar2007
+- [2014 Fiat Ducato](https://sketchfab.com/3d-models/8a651ad182414bb0a8b6c6d8d5bd7c01), razor24
+- [Kamaz 5330](https://sketchfab.com/3d-models/e86a62f4b8c84e03b2c6e32c51474bc7), davidbroutian
+- [Generic Town Bus](https://sketchfab.com/3d-models/14fe03d792914d51b6c6250b393c44fd), own.guest
+- [indonesian bus Ecoline](https://sketchfab.com/3d-models/fda12812ab1147b79c1a6c7aa3adc5f8), agungkuncoro13021986
+- [2001 Crown Victoria Taxi Game Prop](https://sketchfab.com/3d-models/2429a825ff1646568e8e6e1453f9c501), haoliu95
+- [Etalon A079 bus low poly easy stylised](https://sketchfab.com/3d-models/a1a4bc64ec224ba18208829f36a8d47d), dzhusione
+- [Low poly lada niva](https://sketchfab.com/3d-models/b67df18b55ab497ba30cdbd6be7dee19), RitiWox
+- [Mercedes Benz G-class W263](https://sketchfab.com/3d-models/1a2a52b16cad4e618af347461817895c), Lexyc16
+- [Mercedes w124 300ce](https://sketchfab.com/3d-models/54a881bc475f4aa089974a22e018c1d8), timmiethizz
+- [Tesla Model 3](https://sketchfab.com/3d-models/123c10f376ec4f18b93c73afc382808b), David\_Holiday
+- [Ford Mustang](https://sketchfab.com/3d-models/a15d70f2bc0544e5b3e8bd1d5b6d5de1), David\_Holiday
+- [VAZ 2107](https://sketchfab.com/3d-models/vaz-2107-c408bafeadd94e10bbd984a45d86d5d5), Alex (alex.ars.460)
+- [Nissan GTR 2015](https://sketchfab.com/3d-models/nissan-gtr-2015-ff56607d5c2243ad93bf4df3825a6c44), David\_Holiday
+- [Porsche 911 (930) Turbo 1975](https://sketchfab.com/3d-models/porsche-911-930-turbo-1975-de1ffd344c41481892511f7fd332c136), Lexyc16
